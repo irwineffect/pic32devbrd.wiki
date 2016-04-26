@@ -1,5 +1,3 @@
-Welcome to the pic32devbrd wiki!
-
 Schematics for current and previous revisions of the board can be found in the [docs folder](https://github.com/irwineffect/pic32devbrd/tree/master/docs) of the repository.
 
 ##Known Issues:
